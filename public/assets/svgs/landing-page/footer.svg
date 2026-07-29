@@ -1,0 +1,27 @@
+<svg width="2595" height="2228" viewBox="0 0 2595 2228" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_809_2283)">
+<path d="M2357.08 796.108C2069.08 418.984 1611.5 320.225 1418.72 317.985C1728.08 441.098 1818.22 679.742 1824.62 783.675C1887.29 660.684 2205.71 740.717 2357.08 796.108Z" fill="#507053"/>
+<path d="M2288.11 770.59C2039.83 446.218 1645.85 360.898 1479.9 358.784C1746.32 464.887 1824.15 670.06 1829.76 759.383C1883.58 653.749 2157.75 722.84 2288.11 770.59Z" fill="#859D88"/>
+<path d="M2189.62 714.787C2009.94 479.248 1724.29 417.696 1603.93 416.362C1797.03 493.181 1853.23 642.262 1857.19 707.2C1896.36 630.33 2095.13 680.229 2189.62 714.787Z" fill="#9EA89F"/>
+<path d="M2114.63 675.135C1987.41 509.519 1785.92 465.651 1701.08 464.419C1837.38 518.765 1877.35 623.447 1880.31 668.995C1907.72 615.187 2047.95 650.668 2114.63 675.135Z" fill="#A3AFA4"/>
+</g>
+<g opacity="0.84" filter="url(#filter1_f_809_2283)">
+<path d="M2044 1227C2044 1678.22 962.217 1818 511 1818C705.5 921.5 617 1195.5 410 1227C410 775.783 775.783 410 1227 410C1678.22 410 2044 775.783 2044 1227Z" fill="url(#paint0_linear_809_2283)"/>
+</g>
+<defs>
+<filter id="filter0_f_809_2283" x="1181.02" y="80.2844" width="1413.77" height="953.523" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="118.85" result="effect1_foregroundBlur_809_2283"/>
+</filter>
+<filter id="filter1_f_809_2283" x="0" y="0" width="2454" height="2228" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="205" result="effect1_foregroundBlur_809_2283"/>
+</filter>
+<linearGradient id="paint0_linear_809_2283" x1="645" y1="489.5" x2="2015.5" y2="1961" gradientUnits="userSpaceOnUse">
+<stop stop-color="#531507"/>
+<stop offset="1" stop-color="#EF9278"/>
+</linearGradient>
+</defs>
+</svg>

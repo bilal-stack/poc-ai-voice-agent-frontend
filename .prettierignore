@@ -1,0 +1,9 @@
+node_modules
+.next
+public
+package-lock.json
+.github
+.agents
+plugins
+playwright-report
+test-results
